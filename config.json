@@ -1,0 +1,26 @@
+{
+    "backup_location": "/run/media/exHDD/backups",
+    "backup_dirs": [
+        "/var",
+        "/usr",
+        "/etc",
+        "/opt",
+        "/lib",
+        "/srv",
+        "/root",
+        "/bin",
+        "/home"
+    ],
+    
+    "_comment": "You can adjust the flags below to tune performance and behavior. These are advanced settings; modify them only if you understand their implications.",
+    "flags": {
+        "GC_FREQUENCY": 2000,
+        "ETA_SAMPLE_SIZE": 3,
+        "COMPRESSION_LEVEL": 1,
+        "LINE_CLEAR_LENGTH": 80,
+        "MAX_CONTENT_HISTORY": 3,
+        "INDEX_SAVE_FREQUENCY": 10000,
+        "MEMORY_CHECK_FREQUENCY": 5000,
+        "PROGRESS_UPDATE_FREQUENCY": 250
+    }
+}

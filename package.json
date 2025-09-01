@@ -1,0 +1,11 @@
+{
+    "name": "backer",
+    "version": "0.0.1",
+    "description": "A high-performance, scalable file backup system with deduplication, compression, and version history tracking.",
+    "main": "index.js",
+    "scripts": {
+        "start": "sudo node index.js"
+    },
+    "author": "CaviraOSS",
+    "license": "Apache-2.0"
+}
